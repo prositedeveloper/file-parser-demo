@@ -16,6 +16,16 @@ Qt-приложение демонстрирует парсинг большог
 
 Требуются Qt 6.5+ и компилятор C++17.
 
+### Qt Creator
+
+Откройте файл `FileParserDemo.pro` через **Открыть проект** в Qt Creator.
+Выберите набор Qt с компилятором MinGW 64-bit и соберите проект кнопкой
+**Собрать** или сочетанием `Ctrl+B`.
+
+Запуск выполняется кнопкой **Запустить** (`Ctrl+R`).
+
+### Сборка из терминала с CMake
+
 ```powershell
 cd C:\Users\ACER\Desktop\file-parser-demo
 & "C:\Qt\Tools\CMake_64\bin\cmake.exe" -S . -B build `
@@ -26,7 +36,15 @@ cd C:\Users\ACER\Desktop\file-parser-demo
 .\build\FileParserDemo.exe
 ```
 
-Можно открыть папку проекта в Qt Creator и собрать конфигурацию MinGW 64-bit.
+### Сборка из терминала с qmake
+
+```powershell
+mkdir build-qmake
+cd build-qmake
+& "C:\Qt\6.12.0\mingw_64\bin\qmake.exe" ..\FileParserDemo.pro
+& "C:\Qt\Tools\mingw1310_64\bin\mingw32-make.exe" -j2
+.\release\FileParserDemo.exe
+```
 
 ## Проверка
 
