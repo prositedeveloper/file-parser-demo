@@ -1,0 +1,17 @@
+build/
+debug/
+release/
+*.user
+*.o
+*.obj
+*.exe
+*.dll
+moc_*
+qrc_*
+ui_*
+.qmake.stash
+Makefile
+Makefile.*
+CMakeFiles/
+CMakeCache.txt
+sample_big.txt
